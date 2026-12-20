@@ -1,136 +1,203 @@
-<h1 align="left">rollce</h1>
-
-<p>
-  <code>Backend & Web Engineer</code> |
-  <code>Telegram Bots & Mini Apps</code> |
-  <code>AI Automation Builder</code> |
-  <code>Open Source SaaS Builder</code>
-</p>
-
-I build backend systems, Telegram bots and mini apps, AI automations, and practical web products from idea to production deployment.
-
-<p>
-  <a href="https://github.com/rollce"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-rollce-111111?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="https://t.me/rollsev"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@rollsev-2AABEE?style=flat-square&logo=telegram&logoColor=white" /></a>
-  <img alt="Railway" src="https://img.shields.io/badge/Railway-Portfolio%20Suite-0B0D0E?style=flat-square" />
-</p>
-
----
-
-## Services I Provide
-
-- Backend API Development: architecture and implementation of reliable REST services, auth flows, integrations, and production-ready business logic.
-- Telegram Bot Development: bots for support, notifications, moderation, CRM flows, and business operations.
-- Telegram Mini Apps: full web interfaces inside Telegram with secure backend integration.
-- AI Automations: assistants and workflow automations for repetitive business tasks.
-- Web Application Development: modern web apps from architecture to deployment (`Next.js`, `React`, `TypeScript`).
-
-## Case Studies
-
-| Case | Problem | My Solution | Current Outcome |
-|---|---|---|---|
-| Atlas (Multi-tenant SaaS) | Most portfolio apps do not show real SaaS architecture | Built monorepo platform with tenancy, RBAC, billing gates, worker queues, and Railway deployment | Production-ready open-source system on `atlas.rollsev.work` |
-| Campus Track | Student teams lose deadlines and task ownership | Multi-page project and task platform with status transitions and analytics | Deployed MVP with API routes and real workflow structure |
-| Essay Insight AI | Essay feedback is slow and unclear | Explainable scoring pipeline with readability, structure, and coherence metrics | Live analysis product with methodology page and scoring API |
-| QueueCare Navigator | Patients choose wrong queues and waste time | Triage scoring + clinic recommendation engine based on urgency and wait thresholds | Live healthcare routing prototype with clear decision logic |
-
-## Flagship Open Source Project
-
-| Project | Focus | Repo | Live |
-|---|---|---|---|
-| Atlas | Multi-tenant SaaS platform (`web` + `api` + `worker` + `postgres` + `redis`) with policy-based RBAC and production deployment | [Repo](https://github.com/rollce/atlas) | [Live](https://atlas.rollsev.work) |
-
-## Portfolio Suite (13 Distinct Products)
-
-All 13 services are deployed under one Railway ecosystem and represented by dedicated repositories.
-
-| Project | Problem Solved | Repo | Live |
-|---|---|---|---|
-| Open Data Lab | Open data is hard to understand for non-experts | [Repo](https://github.com/rollce/open-data-lab) | [Live](https://data.rollsev.work) |
-| Campus Track | Student teams lose control over deadlines and task ownership | [Repo](https://github.com/rollce/campus-track) | [Live](https://track.rollsev.work) |
-| Essay Insight AI | Essay feedback is slow and non-transparent | [Repo](https://github.com/rollce/essay-insight-ai) | [Live](https://essay.rollsev.work) |
-| RentWise Splitter | Roommates argue over shared expenses | [Repo](https://github.com/rollce/rentwise-splitter) | [Live](https://rent.rollsev.work) |
-| QueueCare Navigator | Patients waste time in wrong clinic queues | [Repo](https://github.com/rollce/queuecare-navigator) | [Live](https://queue.rollsev.work) |
-| SafePath Campus | Students need safer night movement planning | [Repo](https://github.com/rollce/safepath-campus) | [Live](https://safe.rollsev.work) |
-| FoodLoop Home | Households waste food due to poor pantry visibility | [Repo](https://github.com/rollce/foodloop-home) | [Live](https://food.rollsev.work) |
-| SkillBridge Local | Communities fail to match volunteers to needs quickly | [Repo](https://github.com/rollce/skillbridge-local) | [Live](https://skill.rollsev.work) |
-| parsingfreelans | Freelance exchange automation with Telegram control, lead scoring, and diagnostics | [Repo](https://github.com/rollce/parsingfreelans) | Internal PoC |
-| DialogSpyBot | Telegram Business archive system with web dossier (`Go`, `PostgreSQL`, `Docker`) | [Repo](https://github.com/rollce/DialogSpyBot) | — |
-| fragmentsender | API automation for Fragment Stars/Premium operations (`Python`, `FastAPI`, `aiohttp`) | [Repo](https://github.com/rollce/fragmentsender) | — |
-| ton-price-bot | Telegram market bot with charted price updates (`Python`, `aiogram`, `matplotlib`) | [Repo](https://github.com/rollce/ton-price-bot) | — |
-| rollsev-work | Main personal website with unique visitors counter and production domain setup | [Repo](https://github.com/rollce/rollsev-work) | [Live](https://rollsev.work) |
-
-
-## Core Expertise
-
-### Backend Focus
-- API architecture and route design
-- Data modeling and validation
-- Multi-tenant SaaS patterns (`tenant_id`, RBAC, policy guards)
-- Redis/PostgreSQL integration patterns
-- Webhooks and external service integrations
-- Production deployment with Railway
-
-### Telegram Expertise
-- Telegram Bot API flows
-- Telegram Mini App architecture
-- Bot-driven automation and alerting
-- Multi-step conversational UX for business tasks
-
-### AI Automation Use Cases
-- Automatic text analysis and classification
-- Workflow assistants for repetitive operations
-- Decision support pipelines for support and ops teams
-
-### Web Development
-- Product-oriented frontend architecture
-- Multi-page application structure (App Router)
-- Stateful UX flows (auth bootstrap, role-based actions, loading/error/empty states)
-- Practical UI systems for clear user workflows
-
-## System Design Approach
-
-```mermaid
-flowchart LR
-  A["User / Telegram Mini App"] --> B["Next.js Frontend"]
-  B --> C["API Route Handlers"]
-  C --> D["Business Logic"]
-  D --> E["PostgreSQL / Redis"]
-  D --> F["External APIs / Bot API"]
-  F --> G["Telegram Bots / Integrations"]
-```
-
-## Reliability & Delivery
-
-- Versioned repositories with reproducible local setup
-- Validation and defensive checks on API routes
-- Monorepo quality gates: lint + typecheck + tests
-- Clear environment-driven configuration
-- CI-ready workflow and production deployment discipline
-- Domain-based public access for portfolio review
-
-## Profile Versions
-
-- University-focused profile: [README.university.md](https://github.com/rollce/rollce/blob/main/README.university.md)
-- Client-focused profile: [README.clients.md](https://github.com/rollce/rollce/blob/main/README.clients.md)
-
-## Roadmap (Now)
-
-- Build a production service for sourcing and delivery workflows from China.
-- Expand Telegram Mini App portfolio with stronger business cases.
-- Add stronger measurable outcomes to portfolio case studies.
-
-## Contact
-
-Open to internships, collaborations, and product engineering partnerships.
-
-- Telegram: [@rollsev](https://t.me/rollsev)
-- GitHub: [rollce](https://github.com/rollce)
-
-## Contribution Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Denis. Telegram bots, scrapers and web apps that take payments and run in production" width="100%">
+</picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rollce/rollce/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rollce/rollce/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/rollce/rollce/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="91 repositories, 4+ years, 18+ Telegram products, 3–7 days typical delivery" width="100%">
 </picture>
+
+Telegram: [@denis_larp](https://t.me/denis_larp)
+
+## Selected work
+
+Commercial projects. Most use working names; demos and code walkthroughs on request.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Arixo VPN
+Telegram Mini App · VPN service
+
+A full VPN service inside Telegram. Users pick a plan, pay and get their configs without leaving the chat. The team runs it from a separate admin panel.
+
+- Mini App storefront and admin panel
+- Subscriptions, payments and referrals
+- Configs generated for every device
+
+<sub>TypeScript · React · Fastify · Prisma · PostgreSQL</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [Arixo Proxy](https://t.me/ArixoProxyBot?start=p_github)
+Telegram proxy service · in production
+
+MTProto proxy for Telegram, a web proxy and VPN, sold and managed in one bot. Payments, renewals and support run without manual work.
+
+- Sales bot with tariffs and auto-renewals
+- Operator CRM and a support bot that hands off to people
+- Monitoring panel for the whole server fleet
+
+<sub>Python · aiogram 3 · Next.js · PostgreSQL</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Atlas
+Multi-tenant B2B SaaS
+
+One codebase serves many companies, each with its own data, roles and plan. The hard parts of SaaS are built in from the start.
+
+- Tenant isolation and role-based access
+- Plan limits and feature gates
+- Background workers with retries and dead-letter handling
+
+<sub>TypeScript · React · Redis · PostgreSQL</sub>
+
+</td>
+<td valign="top">
+
+### Silk Route
+Cross-border commerce · Mini App
+
+Buyers order goods from 1688, Taobao, Poizon and Pinduoduo through a Telegram Mini App or a web cabinet. Managers handle every order in one admin panel.
+
+- Telegram login, orders, payments, notifications
+- Admin panel and a lead form site
+- Monorepo: API, Mini App, admin, site
+
+<sub>TypeScript · Fastify · Prisma · Telegram Mini Apps</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### PriceLens
+Price intelligence · Scraping
+
+Paste a product link from a Chinese marketplace and get the final price in rubles in seconds. All three sources sit behind heavy anti-bot protection.
+
+- Taobao, Dewu and Pinduoduo
+- Persistent browser sessions for stable scraping
+- Exchange rates cached daily
+
+<sub>Python · Playwright · FastAPI · Next.js</sub>
+
+</td>
+<td valign="top">
+
+### LeadHunter
+Lead engine for freelancers
+
+Watches 7 freelance marketplaces, picks projects that fit your stack and drafts a pitch with an LLM. You send it with one tap in Telegram.
+
+- 7 marketplace adapters
+- Lead scoring by stack and budget
+- Drafted proposals, approved from Telegram
+
+<sub>Python · Playwright · OpenAI · Telegram</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### AdDesk
+Ad sales for Telegram channels
+
+Advertisers book and pay for a slot in the bot. The admin approves it and the post goes out on schedule.
+
+- Booking flow: format, date, text
+- Moderation and scheduled posting
+- Web cabinet with calendar, analytics and exports
+
+<sub>Python · aiogram 3 · FastAPI · APScheduler</sub>
+
+</td>
+<td valign="top">
+
+### SignalForge
+Algorithmic trading bot
+
+Combines whale transactions, market data, news sentiment and social mentions into one signal, and trades only when several sources agree.
+
+- 4 independent async signal sources
+- News classified by an LLM
+- Risk rules: confirmation window, position limits
+
+<sub>Python · asyncio · OpenAI · PostgreSQL</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### AgentOps
+Control center for AI agents
+
+Coding agents connect over MCP, plan their tasks and report what they did. You follow and steer them from one dashboard.
+
+- Remote MCP server with scoped tokens
+- Projects, tasks and an activity feed
+- Dashboard with GitHub sign-in
+
+<sub>TypeScript · Next.js · MCP · PostgreSQL</sub>
+
+</td>
+<td valign="top">
+
+### BotFoundry
+Telegram bot builder
+
+Every customer launches their own Telegram bot from one admin bot, without writing code.
+
+- Many client bots on one codebase
+- Bot tokens encrypted at rest
+- Webhooks registered per bot
+
+<sub>TypeScript · NestJS · Prisma · PostgreSQL</sub>
+
+</td>
+</tr>
+</table>
+
+## What I build
+
+| Service | What you get |
+|---|---|
+| **Telegram bots and Mini Apps** | Shops, subscriptions, paid channels, CRM and support bots with Stripe, crypto and Telegram Stars |
+| **Scraping and data** | Marketplaces and catalogs on a schedule, delivered to Excel, Google Sheets, a database or an API |
+| **Web apps and SaaS** | Next.js and FastAPI products with sign-in, roles, dashboards and a production deploy |
+| **Payments and integrations** | Stripe, Crypto Pay, TON, webhooks, CRMs and third-party APIs connected end to end |
+| **Automation with LLMs** | Lead scoring, content pipelines and agents for routine work |
+
+## Stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | Python, TypeScript, Go, Swift |
+| **Backend** | FastAPI, aiogram, Fastify, NestJS, Node.js |
+| **Frontend** | Next.js, React, Telegram Mini Apps |
+| **Data** | PostgreSQL, Redis, Prisma, Playwright |
+| **Infra** | Docker, Linux, Nginx, GitHub Actions |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" alt="Share of code by language across all repositories" width="100%">
+</picture>
+
+## How we work
+
+1. **Brief.** You describe the idea in a few lines, no spec needed.
+2. **Plan and price.** A written scope and a fixed quote the same day.
+3. **Build.** Regular progress updates, usually 3–7 days.
+4. **Demo.** A test link or a screen recording before handover.
+5. **Handover.** Source code, a deploy guide and your own accounts.
+
+Write to [@denis_larp](https://t.me/denis_larp) with what you want to build.
